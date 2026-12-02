@@ -55,8 +55,8 @@
 .consent .route:target, .consent:not(:has(.route:target)) #email { display: grid; grid-template-columns: auto 1fr; gap: 14px; }
 .agree { align-self: start; margin: .27em 0; width: 1.25rem; height: 1.25rem; accent-color: #1d4c3b; }
 .agree + label { cursor: pointer; }
-.action { display: flex; flex-wrap: wrap; gap: .5rem; grid-column: 1/-1; margin-top: .4rem; }
-.action a, .action button { display: inline-block; padding: .78em 1.45em; font: inherit; font-weight: 700; border: 0; }
+.action { display: grid; grid-template-columns: minmax(0, 20rem); gap: .8rem; grid-column: 1/-1; margin-top: .4rem; }
+.action a, .action button { display: block; text-align: center; border-radius: .4rem; padding: .78em 1.45em; font: inherit; font-weight: 700; border: 0; }
 .action a { background: #e5953e; text-decoration: none; }
 .action button { background: #e2e6e2; color: #566157; }
 .agree:not(:checked) ~ .action a, .agree:checked ~ .action button { display: none; }
