@@ -1,17 +1,25 @@
 .journal-section { background: #f5f5ef; }
 .journal-section h2 { margin-top: 0; }
 .journal-grid {
+  --card-gap: 12px;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(22px, 3vw, 44px);
-  margin-top: 36px;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 4 * var(--card-gap)) / 5);
+  gap: var(--card-gap);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  margin-top: 24px;
 }
-.journal-card { background: #fff; }
+.journal-card { min-width: 0; background: #fff; scroll-snap-align: start; }
 .journal-card a { display: block; height: 100%; color: #172b25; text-decoration: none; }
 .journal-card img { width: 100%; height: auto; aspect-ratio: 16/9; display: block; object-fit: cover; }
-.journal-card div { padding: clamp(18px, 2.4vw, 32px); }
-.journal-card h3 { font-size: clamp(1.25rem, 2.2vw, 1.8rem); line-height: 1.22; margin: 0 0 12px; }
-.journal-card p { margin: 0; color: #43554d; line-height: 1.65; font-size: 1rem; }
+.journal-card div { padding: 12px; overflow-wrap: anywhere; }
+.journal-card time { font-size: .875rem; color: #43554d; }
+.journal-card h3 { font-size: clamp(1rem, 1.25vw, 1.125rem); line-height: 1.25; margin: 6px 0; }
+.journal-card p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin: 0; color: #43554d; line-height: 1.45; font-size: 1rem; }
+@media (max-width: 980px) {
+  .journal-grid { grid-auto-columns: min(78%, 16rem); }
+}
 .journal-card a:hover h3, .journal-card a:focus-visible h3 { text-decoration: underline; text-underline-offset: .14em; }
 .journal-page, .journal-page * { box-sizing: border-box; }
 .journal-page {
@@ -19,7 +27,8 @@
   color: #172b25; background: #f5f5ef; font: 1rem/1.65 Manrope, Arial, sans-serif;
 }
 .journal-page a { color: inherit; text-underline-offset: .2em; }
-.journal-page :focus-visible, .journal-card a:focus-visible { outline: 3px solid #ad6422; outline-offset: 3px; }
+.journal-card a:focus-visible { outline: 3px solid #ad6422; outline-offset: -3px; }
+.journal-page :focus-visible { outline: 3px solid #ad6422; outline-offset: 3px; }
 .journal-page .shell { max-width: 1320px; margin: 0 auto; padding: 0 6%; display: flex; align-items: center; gap: 1.25rem; }
 .journal-nav { background: white; border-bottom: 1px solid #d4dcd5; }
 .journal-nav .shell { min-height: 70px; justify-content: space-between; }
@@ -53,7 +62,6 @@
 .agree:not(:checked) ~ .action a, .agree:checked ~ .action button { display: none; }
 .cancel { display: inline-block; margin-top: 1.2rem; }
 @media(max-width: 650px) {
-  .journal-grid { grid-template-columns: 1fr; }
   .journal-nav .shell { gap: .3rem; padding: 0 4%; }
   .journal-footer .shell { align-items: start; flex-direction: column; gap: .65rem; }
 }
