@@ -74,3 +74,9 @@
 .offer-lonking .offer-table [scope="rowgroup"] { font-weight: 800; padding-top: 9px; color: white; }
 .offer-card.is-open .offer-model { visibility: hidden; }
 @media (hover: hover) { .offer-card:hover .offer-model { visibility: hidden; } }
+
+/* Related article links */
+.reader .related-articles { border-top: 1px solid #b8c4bb; margin-top: 2rem; padding-top: 1.25rem; }
+.reader .related-articles h2 { margin-top: 0; }
+.reader .related-articles ul { padding-inline-start: 1.3rem; }
+.reader .related-articles li + li { margin-top: .5rem; }
