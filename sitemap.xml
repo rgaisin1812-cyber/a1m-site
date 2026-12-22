@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://a1m.am/</loc></url>
-  <url><loc>https://a1m.am/en.html</loc></url>
-  <url><loc>https://a1m.am/ru.html</loc></url>
+  <url><loc>https://a1m.am/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://a1m.am/en.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://a1m.am/ru.html</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://a1m.am/journal/crane-truck-hy.html</loc></url>
   <url><loc>https://a1m.am/journal/crane-truck-en.html</loc></url>
   <url><loc>https://a1m.am/journal/crane-truck-ru.html</loc></url>
@@ -18,4 +18,7 @@
   <url><loc>https://a1m.am/journal/bauma-china-2026-ru.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://a1m.am/journal/bauma-china-2026-en.html</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://a1m.am/journal/bauma-china-2026-hy.html</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://a1m.am/journal/sany-excavators-2026-ru.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://a1m.am/journal/sany-excavators-2026-en.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://a1m.am/journal/sany-excavators-2026-hy.html</loc><lastmod>2026-12-22</lastmod></url>
 </urlset>
