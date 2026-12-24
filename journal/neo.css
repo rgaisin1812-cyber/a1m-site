@@ -1,0 +1,27 @@
+.reader h1{font-weight:800;text-wrap:balance;font-size:clamp(2rem,4.35vw,3.45rem)}
+.reader h2{letter-spacing:-.024em;text-wrap:balance}
+.reader h3{font-size:1.3rem;margin-bottom:.45em;line-height:1.3}
+figure{margin:1.4rem 0 1.65rem}
+figure img{display:block;width:100%;height:auto}
+figure.factory img{aspect-ratio:3/1;object-fit:cover;object-position:50% 0%}
+figcaption,.reader small,.reader time{display:block;color:#52645b;font-size:.875rem;line-height:1.5}
+figcaption{margin-top:.55rem}
+.reader p{font-size:1.08rem;margin:.7em 0 1.15em}
+.reader .intro{line-height:1.52;letter-spacing:-.012em}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;line-height:1.45;margin:22px 0 12px}
+tr{border-bottom:1px solid #d2dbd4}
+tbody tr:nth-child(odd){background:#fff}
+th,td{padding:13px 16px;text-align:left}
+thead{background:#17332a;color:white;font-size:.93em}
+.sales :is(th,td):not(:first-child){text-align:right}
+.sales tbody :last-child{font-weight:bold}
+.sales tbody tr:last-child{background:#f8e8d3}
+.models td:nth-child(2){white-space:nowrap}
+.models th:first-child{white-space:nowrap}
+.reader .quote{display:inline-block;text-decoration:none;font-weight:800;background:#e5953e;border-radius:.4rem;padding:.85rem 1.35rem;line-height:1.4;text-align:center}
+.reader .quote:hover{background:#eda852}
+@media(max-width:600px){th,td{padding:.7rem .42rem}table{font-size:clamp(.75rem,3.4vw,.94rem)}.reader p{font-size:1.01rem}.reader h1{font-size:clamp(1.82rem,7.6vw,2.3rem)}.reader .quote{width:100%}.reader h2{margin-top:1.4em}.journal-nav .brand img{width:min(38vw,160px)}}
+
+.reader table{overflow-wrap:anywhere}.reader th,.reader td{hyphens:auto}.reader h2{overflow-wrap:anywhere}.reader .quote{overflow-wrap:anywhere}.reader figure:not(.factory) img{aspect-ratio:auto}
+
+.neo-table-scroll{overflow-x:auto;max-width:100%;margin:1rem 0}.neo-spec{min-width:640px;margin:0}.neo-spec td{text-align:right;white-space:nowrap}.neo-spec thead th:not(:first-child){white-space:nowrap;text-align:right}.neo-spec tbody th{font-weight:600}.reader li{margin:.45rem 0}.reader figure img{border-radius:4px}.reader .quote{margin:0 0 1.6rem}.reader figure:has(img[src="neo-tm.webp"]),.reader figure:has(img[src="neo-sp.webp"]){max-width:650px;margin-inline:auto}
