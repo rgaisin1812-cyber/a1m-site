@@ -1,0 +1,29 @@
+.reader { overflow-wrap: anywhere; }
+.reader time, .catalog { color: #43554d; }
+.starters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(8px,2vw,20px); margin-top: 1.5rem; }
+.starters figure { background: white; margin: 0; padding: 4%; border: 1px solid #d3dbd4; border-radius: 12px; }
+.starters img { width: 100%; height: auto; aspect-ratio: 325/232; object-fit: contain; display: block; }
+.starters figcaption, .catalog { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: .25rem .75rem; padding-top: .65rem; font-size: .95rem; }
+.starters figcaption { border-top: 1px solid #d3dbd4; }
+.starters b { font: bold clamp(.82rem,3.4vw,1.18rem) monospace; white-space: nowrap; }
+.starters mark { background: #ffd78c; padding: 2px; color: inherit; }
+.reader ol { padding-left: 1.8rem; }
+.reader li { padding: .75rem 0 .75rem .5rem; border-bottom: 1px solid #d1dbd4; }
+.reader li::marker { font-weight: bold; color: #9a4a0d; }
+.reader table { border-spacing: 0; width: 100%; background: #fff; border-radius: 10px; overflow: hidden; line-height: 1.45; }
+.reader th, .reader td { text-align: left; vertical-align: top; padding: .8rem 1rem; border-bottom: 1px solid #dde4de; }
+.reader thead { background: #172b25; color: white; }
+.reader section { padding: clamp(16px, 4vw, 32px); margin: 2rem 0 0; }
+.reader section h2 { margin-top: 0; }
+.example { background: #faedd7; border-left: 4px solid #e5953e; }
+.example blockquote { margin: 0; font-size: 1.06rem; }
+.quote { background: #172b25; color: white; border-radius: 12px; }
+.quote a { display: inline-block; padding: .75em 1.3em; font-weight: 700; text-decoration: none; border-radius: 6px; background: #ffb348; color: #10211c; }
+.quote a:hover { background: #ffd18a; }
+@media (max-width: 610px) {
+  .reader thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .reader tbody, .reader tr, .reader th, .reader td { display: block; }
+  .reader tbody th { padding-bottom: .2rem; border: 0; }
+  .reader td { padding-top: 0; }
+  .reader table { table-layout: fixed; }
+}
