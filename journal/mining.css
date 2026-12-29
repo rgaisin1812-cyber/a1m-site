@@ -1,0 +1,27 @@
+.reader h2,.reader h3,.reader a{overflow-wrap:anywhere}
+.reader figure{margin:1.7rem 0}
+.reader figure img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:white}
+.reader figcaption,.reader .note{font-size:.94rem;color:#40554a;margin:.55rem 0 0}
+.reader figcaption{text-align:center}
+.reader table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}
+.reader th,.reader td{text-align:right;padding:.75rem .65rem;line-height:1.4}
+.reader th:first-child{text-align:left;white-space:nowrap}
+.reader thead{background:#172b25;color:white}
+.reader tbody tr:nth-child(even){background:#e7ede6}
+.reader .specs{overflow-x:auto;margin-top:1rem}
+.reader .quote{border-top:2px solid #ad6422;margin-top:1.8rem;padding-top:1.25rem}
+.reader .quote a{display:inline-block;background:#172b25;color:white;padding:.85rem 1.2rem;font-weight:bold;text-decoration:none;line-height:1.4;border-radius:.35rem}
+.reader .quote a:hover{text-decoration:underline}
+@media(max-width:760px){
+.reader table.trucks,.reader .trucks tbody{display:block;background:transparent}
+.reader .trucks thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.reader .trucks tr{display:block;margin-bottom:1rem;background:white}
+.reader .trucks th{display:block;background:#172b25;color:white}
+.reader .trucks td{display:flex;justify-content:space-between;gap:.6rem;white-space:nowrap}
+.reader .trucks td:before{content:attr(data-label);text-align:left;white-space:normal;overflow-wrap:anywhere}
+.reader th,.reader td{font-size:.95rem;padding:.5rem}
+.reader thead th{overflow-wrap:anywhere}
+.reader .specs{overflow:visible}
+.reader h1{font-size:clamp(1.6rem,7vw,2.6rem)}
+.journal-nav nav a{padding:.24rem;font-size:.82rem}
+}
